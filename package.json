@@ -1,0 +1,13 @@
+{
+  "name": "absmath-portal",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Official web portal for Assam Bangiya Saraswat Math (Kokilamukh, Jorhat, Assam)",
+  "scripts": {
+    "build:css": "tailwindcss -i ./src/input.css -o ./assets/css/tailwind.min.css --minify",
+    "watch:css": "tailwindcss -i ./src/input.css -o ./assets/css/tailwind.min.css --watch"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.17"
+  }
+}

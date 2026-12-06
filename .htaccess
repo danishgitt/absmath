@@ -1,0 +1,14 @@
+# SEO-Optimized Clean URLs Configuration
+RewriteEngine On
+RewriteBase /
+
+# Ensure trailing slash for directories without redirect loop
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteRule ^(.*[^/])$ /$1/ [L,R=301]
+
+# Serve directory index.html
+DirectoryIndex index.html
+
+# Canonical domain configuration
+# RewriteCond %{HTTP_HOST} !^absmath\.org$ [NC]
+# RewriteRule ^(.*)$ https://absmath.org/$1 [L,R=301]

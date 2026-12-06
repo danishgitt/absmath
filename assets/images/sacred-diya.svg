@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <!-- Flame Glow Outer -->
+  <circle cx="60" cy="38" r="28" fill="url(#flameGlow)" opacity="0.65"/>
+  <!-- Flame Inner -->
+  <path d="M60,12 C64,24 74,38 70,52 C67,62 53,62 50,52 C46,38 56,24 60,12 Z" fill="url(#flameGrad)" filter="url(#dropGlow)"/>
+  <path d="M60,26 C62,33 66,41 64,48 C62,54 58,54 56,48 C54,41 58,33 60,26 Z" fill="#FFE082"/>
+  <!-- Clay Diya Base -->
+  <path d="M22,62 C26,56 42,54 60,54 C78,54 94,56 98,62 C104,71 90,88 60,88 C30,88 16,71 22,62 Z" fill="url(#clayGrad)" stroke="#B8860B" stroke-width="1.5"/>
+  <!-- Diya Rim -->
+  <ellipse cx="60" cy="62" rx="38" ry="7" fill="url(#oilGrad)"/>
+  <!-- Diya Pedestal Stand -->
+  <path d="M48,87 L44,104 C44,106 50,108 60,108 C70,108 76,106 76,104 L72,87 Z" fill="url(#clayGrad)" stroke="#B8860B" stroke-width="1.2"/>
+  <ellipse cx="60" cy="104" rx="20" ry="4" fill="#B8860B"/>
+
+  <defs>
+    <radialGradient id="flameGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFB300" stop-opacity="0.9"/>
+      <stop offset="60%" stop-color="#FF7722" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#E65100" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="flameGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFF9C4"/>
+      <stop offset="40%" stop-color="#FFD54F"/>
+      <stop offset="75%" stop-color="#FF7722"/>
+      <stop offset="100%" stop-color="#E65100"/>
+    </linearGradient>
+    <linearGradient id="clayGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D4AF37"/>
+      <stop offset="35%" stop-color="#E65100"/>
+      <stop offset="70%" stop-color="#B71C1C"/>
+      <stop offset="100%" stop-color="#5D4037"/>
+    </linearGradient>
+    <linearGradient id="oilGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#5D4037"/>
+      <stop offset="50%" stop-color="#FFB300"/>
+      <stop offset="100%" stop-color="#5D4037"/>
+    </linearGradient>
+    <filter id="dropGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="0" stdDeviation="4" flood-color="#FF9800"/>
+    </filter>
+  </defs>
+</svg>

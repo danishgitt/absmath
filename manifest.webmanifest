@@ -1,0 +1,16 @@
+{
+  "name": "Assam Bangiya Saraswat Math",
+  "short_name": "ABS Math",
+  "description": "Assam Bangiya Saraswat Math (Shanti Ashram, Kokilamukh, Jorhat, Assam), founded in 1912 by Srimat Swami Nigamananda Saraswati Paramahansadev.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F5EFEB",
+  "theme_color": "#E65100",
+  "icons": [
+    {
+      "src": "/assets/images/logo.png",
+      "sizes": "130x120",
+      "type": "image/png"
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 340" width="340" height="340" fill="none">
+  <!-- Outer Sacred Frame -->
+  <rect x="8" y="8" width="324" height="324" rx="24" fill="#FAF6EE" stroke="url(#goldFrameGrad)" stroke-width="4"/>
+  <rect x="18" y="18" width="304" height="304" rx="18" fill="#FFFFFF" stroke="#E2D9CC" stroke-width="1.5"/>
+
+  <!-- Corner Ornamental Accents -->
+  <path d="M22,44 L22,26 L40,26" stroke="#D4AF37" stroke-width="3" fill="none"/>
+  <path d="M318,44 L318,26 L300,26" stroke="#D4AF37" stroke-width="3" fill="none"/>
+  <path d="M22,296 L22,314 L40,314" stroke="#D4AF37" stroke-width="3" fill="none"/>
+  <path d="M318,296 L318,314 L300,314" stroke="#D4AF37" stroke-width="3" fill="none"/>
+
+  <!-- QR Pattern Mockup (Crisp, High Contrast) -->
+  <!-- Top Left Finder -->
+  <rect x="42" y="42" width="64" height="64" rx="10" fill="#2C1810"/>
+  <rect x="52" y="52" width="44" height="44" rx="6" fill="#FFFFFF"/>
+  <rect x="60" y="60" width="28" height="28" rx="4" fill="#E65100"/>
+
+  <!-- Top Right Finder -->
+  <rect x="234" y="42" width="64" height="64" rx="10" fill="#2C1810"/>
+  <rect x="244" y="52" width="44" height="44" rx="6" fill="#FFFFFF"/>
+  <rect x="252" y="60" width="28" height="28" rx="4" fill="#E65100"/>
+
+  <!-- Bottom Left Finder -->
+  <rect x="42" y="234" width="64" height="64" rx="10" fill="#2C1810"/>
+  <rect x="52" y="244" width="44" height="44" rx="6" fill="#FFFFFF"/>
+  <rect x="60" y="252" width="28" height="28" rx="4" fill="#E65100"/>
+
+  <!-- Data Grid Pattern -->
+  <g fill="#2C1810">
+    <!-- Row blocks -->
+    <rect x="120" y="44" width="14" height="14" rx="2"/>
+    <rect x="142" y="44" width="14" height="14" rx="2"/>
+    <rect x="178" y="44" width="14" height="14" rx="2"/>
+    <rect x="200" y="44" width="14" height="14" rx="2"/>
+    
+    <rect x="120" y="66" width="14" height="14" rx="2"/>
+    <rect x="156" y="66" width="28" height="14" rx="2"/>
+    <rect x="194" y="66" width="14" height="14" rx="2"/>
+
+    <rect x="120" y="88" width="28" height="14" rx="2"/>
+    <rect x="160" y="88" width="14" height="14" rx="2"/>
+    <rect x="184" y="88" width="24" height="14" rx="2"/>
+
+    <!-- Middle cross band -->
+    <rect x="44" y="120" width="14" height="14" rx="2"/>
+    <rect x="72" y="120" width="20" height="14" rx="2"/>
+    <rect x="106" y="120" width="14" height="14" rx="2"/>
+    <rect x="134" y="120" width="14" height="14" rx="2"/>
+    <rect x="162" y="120" width="28" height="14" rx="2"/>
+    <rect x="204" y="120" width="14" height="14" rx="2"/>
+    <rect x="232" y="120" width="28" height="14" rx="2"/>
+    <rect x="274" y="120" width="24" height="14" rx="2"/>
+
+    <rect x="44" y="142" width="28" height="14" rx="2"/>
+    <rect x="86" y="142" width="14" height="14" rx="2"/>
+    <rect x="114" y="142" width="14" height="14" rx="2"/>
+    <rect x="142" y="142" width="14" height="14" rx="2"/>
+    <rect x="170" y="142" width="14" height="14" rx="2"/>
+    <rect x="198" y="142" width="28" height="14" rx="2"/>
+    <rect x="240" y="142" width="14" height="14" rx="2"/>
+    <rect x="268" y="142" width="30" height="14" rx="2"/>
+
+    <!-- Center Center Badge -->
+    <rect x="132" y="132" width="76" height="76" rx="16" fill="#FAF6EE" stroke="#D4AF37" stroke-width="2.5"/>
+
+    <rect x="44" y="170" width="14" height="14" rx="2"/>
+    <rect x="72" y="170" width="28" height="14" rx="2"/>
+    <rect x="114" y="170" width="14" height="14" rx="2"/>
+    <rect x="212" y="170" width="28" height="14" rx="2"/>
+    <rect x="254" y="170" width="14" height="14" rx="2"/>
+    <rect x="282" y="170" width="16" height="14" rx="2"/>
+
+    <rect x="44" y="198" width="28" height="14" rx="2"/>
+    <rect x="86" y="198" width="14" height="14" rx="2"/>
+    <rect x="114" y="198" width="14" height="14" rx="2"/>
+    <rect x="212" y="198" width="14" height="14" rx="2"/>
+    <rect x="240" y="198" width="28" height="14" rx="2"/>
+    <rect x="282" y="198" width="16" height="14" rx="2"/>
+
+    <!-- Bottom Right Area -->
+    <rect x="120" y="234" width="14" height="28" rx="2"/>
+    <rect x="148" y="234" width="28" height="14" rx="2"/>
+    <rect x="190" y="234" width="14" height="14" rx="2"/>
+    <rect x="218" y="234" width="28" height="28" rx="2"/>
+    <rect x="260" y="234" width="14" height="14" rx="2"/>
+    <rect x="288" y="234" width="10" height="28" rx="2"/>
+
+    <rect x="148" y="262" width="14" height="14" rx="2"/>
+    <rect x="176" y="262" width="28" height="14" rx="2"/>
+    <rect x="260" y="262" width="14" height="28" rx="2"/>
+
+    <rect x="120" y="276" width="28" height="22" rx="2"/>
+    <rect x="162" y="290" width="42" height="8" rx="2"/>
+    <rect x="218" y="276" width="28" height="22" rx="2"/>
+    <rect x="288" y="276" width="10" height="22" rx="2"/>
+  </g>
+
+  <!-- Center OM Icon Emblem inside QR -->
+  <g transform="translate(150, 150) scale(0.4)">
+    <path d="M47.2,35.8 C44.5,35.8 42.1,36.9 40.4,38.6 C38.5,33.5 33.4,30 27.5,30 C19.5,30 13,36.5 13,44.5 C13,50.8 17.1,56.1 22.8,58 C21.4,62.2 21.8,66.9 24.3,70.5 C27.6,75.3 33.1,78 39,78 C48.1,78 55.8,71.2 57.1,62.2 C57.8,62.3 58.6,62.4 59.4,62.4 C70.2,62.4 79,53.6 79,42.8 C79,32 70.2,23.2 59.4,23.2 C56.6,23.2 54,23.8 51.6,24.9 C52.5,22.8 53,20.5 53,18 C53,10.3 46.7,4 39,4 C31.3,4 25,10.3 25,18 L31,18 C31,13.6 34.6,10 39,10 C43.4,10 47,13.6 47,18 Z" fill="#E65100"/>
+    <circle cx="68" cy="8" r="4.5" fill="#E65100"/>
+  </g>
+
+  <!-- UPI / BharatPE Text Ribbon at Bottom -->
+  <rect x="90" y="306" width="160" height="22" rx="11" fill="#E65100"/>
+  <text x="170" y="321" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#FFFFFF" text-anchor="middle" letter-spacing="1">UPI / BHIM / GPay</text>
+
+  <defs>
+    <linearGradient id="goldFrameGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFE082"/>
+      <stop offset="50%" stop-color="#D4AF37"/>
+      <stop offset="100%" stop-color="#FFB300"/>
+    </linearGradient>
+  </defs>
+</svg>
